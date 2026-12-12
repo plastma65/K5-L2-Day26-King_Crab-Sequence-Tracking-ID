@@ -49,19 +49,16 @@ Kiểm chéo vòng tròn (người `k` kiểm khúc người `k+1`): **Tuấn An
 5. **Không commit** `.zip` tự tạo, `annotations.json`, `task.json`, `data/pointcloud/`, `data/related_images/`, `.env`, mật khẩu.
 6. Mô tả vật trong sổ bằng màu/vị trí/lớp (ví dụ "Car trắng làn trái, cách ~12 m"), không dùng ID CVAT tự đánh (mỗi máy một khác).
 
-## 3. Lịch theo giờ (cập nhật 12/12) — nhóm đang TRỄ so với đề
+## 3. Lịch theo giờ (cập nhật 12/12)
 
-Theo đề, Phase 1 phải push **trước phút 130** và nộp cuối ở **phút 225–240** của buổi lab. Nhóm đã trễ cả hai mốc, nên lịch dưới đây là để **làm bù gấp**:
-
-- **Hạn chính thức: 12:00 trưa 13/12** (nộp link LMS + repo phải xong). Mọi việc phải xong **trước mốc này**.
-- 23:59 ngày 13/12 chỉ là giờ BTC thực thu, **không phải kế hoạch**: chỉ dùng để sửa sự cố, không để dồn việc.
-- Mỗi giờ trễ thêm đều lộ ra trong lịch sử commit (commit `Phase 1` càng muộn càng dễ bị trừ). **Ai trễ mốc phải báo lead ngay.**
+- **Hạn nộp: 12:00 trưa 13/12** (nộp link LMS, repo hoàn chỉnh). Mọi việc xong trước mốc này.
+- Ai không kịp mốc của mình thì báo lead sớm để chia lại việc.
 
 Trạng thái 12/12: ✅ `TEAM.md`, `plan.md`, 3 sổ ở gốc · ✅ `nop_bai/p1/1.json` + `goc/1.json` (khúc 0–3) · ⏳ STT 2–5 **chưa push**.
 
-| Mốc (bắt buộc) | Chặng | 1 Tuấn Anh (Lead) | 2 Lâm | 3 Hạnh | 4 Hùng | 5 Thịnh |
+| Mốc | Chặng | 1 Tuấn Anh (Lead) | 2 Lâm | 3 Hạnh | 4 Hùng | 5 Thịnh |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Ngay bây giờ** | LMS | Kiểm repo **public** (mở cửa sổ ẩn danh) | **Cả 5 người tự nộp link repo trên LMS ngay**, không chờ làm xong | | | |
+| **Ngay bây giờ** | LMS | Kiểm repo **public** (mở cửa sổ ẩn danh) | **Cả 5 người tự nộp link repo trên LMS** | | | |
 | **21:00 12/12** | Phase 1 gán khúc | ✅ đã xong; gửi bảng `gid` 1–17 | **Push** `p1/2.json` + `goc/2.json`; ghi luật 40 m + lớp xe buýt vào `QUYET_DINH.md` | Push 3 | Push 4 | Push 5 (khúc dài nhất, bắt đầu ngay) |
 | **21:00–22:30 12/12** | Kiểm chéo + ghép P1 | Kiểm khúc Lâm; `ghep.py`, gửi `khac_biet_p1.csv`, ghép lại | Kiểm khúc Hạnh; sửa dòng của mình | Kiểm khúc Hùng; rà size/yaw frame gối | Kiểm khúc Thịnh; **gộp `KIEM_CHEO.md`** | Kiểm khúc Tuấn Anh |
 | **≤ 23:00 12/12** | **Mốc Phase 1** | `kiem_tra.py --phase 1 --so-nguoi 5` = 0 lỗi → commit **`Phase 1`** → push → **nộp form** | Từ đây **không ai sửa `nop_bai/p1/`** | | | |
