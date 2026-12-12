@@ -3,7 +3,7 @@
 ## Thông tin nhóm
 
 - Tên nhóm: KingCrab
-- Lớp / Level: L3
+- Lớp / Level: L2
 - Repo nhóm: https://github.com/plastma65/K5-L2-Day26-King_Crab-Sequence-Tracking-ID
 - Số thành viên: 5 (dùng `--so-nguoi 5` cho `tools/kiem_tra.py`)
 - Chia khúc và vai: **ngẫu nhiên** bằng `random.Random("king_crab-d26")` (xem [plan.md](plan.md))

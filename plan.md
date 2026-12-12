@@ -1,6 +1,6 @@
 # Kế hoạch nhóm KingCrab · Day 26 Cuboid & Tracking 3D
 
-- Lớp: L3 · Fork: https://github.com/plastma65/K5-L2-Day26-King_Crab-Sequence-Tracking-ID
+- Lớp: L2 · Fork: https://github.com/plastma65/K5-L2-Day26-King_Crab-Sequence-Tracking-ID
 - Lead: Trần Tuấn Anh (`plastma65`) · Nhóm **5 người** → mọi lệnh dùng `--so-nguoi 5` và đủ 5 tệp `1.json … 5.json`.
 - Mục tiêu: chuỗi 25 frame (0–24) đủ vật, đúng lớp, khít, đúng hướng (Phase 1); mỗi vật một Track, một `gid` xuyên 25 frame, không vỡ/tráo ID ở frame gối (Phase 2).
 - **Liêm chính (RULES):** mọi cuboid và Track phải **gán tay trên CVAT**. Không dùng nhãn KITTI gốc, không auto-annotation, không nhờ AI vẽ/sửa khối. AI chỉ dùng tra thao tác CVAT, cú pháp Git/Python.
