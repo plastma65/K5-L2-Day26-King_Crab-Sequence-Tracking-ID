@@ -49,26 +49,29 @@ Kiểm chéo vòng tròn (người `k` kiểm khúc người `k+1`): **Tuấn An
 5. **Không commit** `.zip` tự tạo, `annotations.json`, `task.json`, `data/pointcloud/`, `data/related_images/`, `.env`, mật khẩu.
 6. Mô tả vật trong sổ bằng màu/vị trí/lớp (ví dụ "Car trắng làn trái, cách ~12 m"), không dùng ID CVAT tự đánh (mỗi máy một khác).
 
-## 3. Lịch theo giờ (cập nhật 12/12)
+## 3. Lịch theo giờ (cập nhật 12/12) — nhóm đang TRỄ so với đề
 
-Hạn: **nộp link LMS trước 12:00 ngày 13/12**, bài **thực thu lúc 23:59 ngày 13/12** (link trỏ vào repo, mọi push trước 23:59 đều được tính).
+Theo đề, Phase 1 phải push **trước phút 130** và nộp cuối ở **phút 225–240** của buổi lab. Nhóm đã trễ cả hai mốc, nên lịch dưới đây là để **làm bù gấp**:
 
-Trạng thái 12/12: ✅ `TEAM.md`, `plan.md`, 3 sổ ở gốc · ✅ `nop_bai/p1/1.json` + `goc/1.json` (khúc 0–3) · ⏳ STT 2–5 chưa push.
+- **Hạn chính thức: 12:00 trưa 13/12** (nộp link LMS + repo phải xong). Mọi việc phải xong **trước mốc này**.
+- 23:59 ngày 13/12 chỉ là giờ BTC thực thu, **không phải kế hoạch**: chỉ dùng để sửa sự cố, không để dồn việc.
+- Mỗi giờ trễ thêm đều lộ ra trong lịch sử commit (commit `Phase 1` càng muộn càng dễ bị trừ). **Ai trễ mốc phải báo lead ngay.**
 
-| Mốc | Chặng | 1 Tuấn Anh (Lead) | 2 Lâm | 3 Hạnh | 4 Hùng | 5 Thịnh |
+Trạng thái 12/12: ✅ `TEAM.md`, `plan.md`, 3 sổ ở gốc · ✅ `nop_bai/p1/1.json` + `goc/1.json` (khúc 0–3) · ⏳ STT 2–5 **chưa push**.
+
+| Mốc (bắt buộc) | Chặng | 1 Tuấn Anh (Lead) | 2 Lâm | 3 Hạnh | 4 Hùng | 5 Thịnh |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Ngay bây giờ** | LMS | Mở link repo ở cửa sổ ẩn danh, kiểm repo **public** | **Cả 5 người tự nộp link repo trên LMS** bằng tài khoản cá nhân | | | |
-| **Tối 12/12** | Phase 1 gán khúc | ✅ đã xong; gửi bảng `gid` 1–17 cho Thịnh, Lâm | Gán frame 3–7, **push** `p1/2.json` + `goc/2.json`; ghi luật 40 m + lớp xe buýt vào `QUYET_DINH.md` | Gán 7–11, push 3 | Gán 11–16, push 4 | Gán 16–24, push 5 (khúc dài nhất, làm sớm) |
-| **Sáng 13/12** (trước 11:00) | Kiểm chéo + ghép P1 | Kiểm khúc Lâm; chạy `ghep.py`, gửi `khac_biet_p1.csv`, ghép lại sau sửa | Kiểm khúc Hạnh; sửa dòng của mình | Kiểm khúc Hùng; rà size/yaw 4 frame gối | Kiểm khúc Thịnh; **gộp `KIEM_CHEO.md`** | Kiểm khúc Tuấn Anh |
-| **11:00–12:00 13/12** | **Mốc Phase 1** | `kiem_tra.py --phase 1 --so-nguoi 5` = 0 lỗi → commit **`Phase 1`** → push → **nộp form** | Từ đây **không ai sửa `nop_bai/p1/`** | | | |
-| **Chiều 13/12** (13:00–18:00) | Phase 2 Track + `gid` | `git pull`, ghép lại `nhom_p1.zip`, tạo task `P2`; gộp Track khúc 0–3, cấp `gid` 1–17 → báo Lâm `gid` ở frame 3 | Tạo `P2`, gộp Track; nhận `gid` frame 3, cấp từ 18 → báo frame 7 | Nhận frame 7 → báo frame 11 | Nhận frame 11 → báo frame 16 | Ghi sổ mọi `gid` mới; nhận frame 16 rồi cấp tiếp |
-| **18:00 13/12** | | Push `p2/1.json` + `goc/1.json` | push 2 | push 3 | push 4 | push 5 + `SO_ID.csv` |
-| **18:00–20:00 13/12** | Ghép P2 | `ghep.py --track`, mở `nhom_p2.zip`, **Color by → Instance** tua 25 frame; chép `nop_bai/p2/nhom.json` | Sửa dòng `khac_biet_p2.csv` của mình | Rà size Track ổn định | Ghi lỗi P2 vào `KIEM_CHEO.md` | Đối chiếu `SO_ID.csv` với `gid` thật |
-| **20:00–22:00 13/12** | Báo cáo | `group_report.md` (số dòng `khac_biet` đầu/cuối, 3 ca khó) | Báo cáo cá nhân | Báo cáo cá nhân | Báo cáo cá nhân | Báo cáo cá nhân |
-| **≤ 22:00 13/12** | Chốt | `kiem_tra.py --phase 2 --so-nguoi 5` = 0 lỗi, `git status --short` sạch, push cuối | | | | |
-| 22:00–23:59 | Dự phòng | Chỉ sửa lỗi phát sinh, không thêm việc mới | | | | |
+| **Ngay bây giờ** | LMS | Kiểm repo **public** (mở cửa sổ ẩn danh) | **Cả 5 người tự nộp link repo trên LMS ngay**, không chờ làm xong | | | |
+| **21:00 12/12** | Phase 1 gán khúc | ✅ đã xong; gửi bảng `gid` 1–17 | **Push** `p1/2.json` + `goc/2.json`; ghi luật 40 m + lớp xe buýt vào `QUYET_DINH.md` | Push 3 | Push 4 | Push 5 (khúc dài nhất, bắt đầu ngay) |
+| **21:00–22:30 12/12** | Kiểm chéo + ghép P1 | Kiểm khúc Lâm; `ghep.py`, gửi `khac_biet_p1.csv`, ghép lại | Kiểm khúc Hạnh; sửa dòng của mình | Kiểm khúc Hùng; rà size/yaw frame gối | Kiểm khúc Thịnh; **gộp `KIEM_CHEO.md`** | Kiểm khúc Tuấn Anh |
+| **≤ 23:00 12/12** | **Mốc Phase 1** | `kiem_tra.py --phase 1 --so-nguoi 5` = 0 lỗi → commit **`Phase 1`** → push → **nộp form** | Từ đây **không ai sửa `nop_bai/p1/`** | | | |
+| **07:00–09:30 13/12** | Phase 2 Track + `gid` | Tạo task `P2` từ `nhom_p1.zip`; gộp Track khúc 0–3, cấp `gid` 1–17 → báo Lâm **trước 07:30** | Gộp Track trước; nhận `gid` frame 3, cấp từ 18 → báo frame 7 | Nhận frame 7 → báo frame 11 | Nhận frame 11 → báo frame 16 | Ghi sổ mọi `gid` mới; nhận frame 16 rồi cấp tiếp |
+| **09:30 13/12** | | Push `p2/1.json` + `goc/1.json` | push 2 | push 3 | push 4 | push 5 + `SO_ID.csv` |
+| **09:30–10:30 13/12** | Ghép P2 | `ghep.py --track`, **Color by → Instance** tua 25 frame; chép `nop_bai/p2/nhom.json` | Sửa dòng `khac_biet_p2.csv` | Rà size Track | Ghi lỗi P2 vào `KIEM_CHEO.md` | Đối chiếu `SO_ID.csv` với `gid` thật |
+| **10:30–11:30 13/12** | Báo cáo | `group_report.md` | Báo cáo cá nhân | Báo cáo cá nhân | Báo cáo cá nhân | Báo cáo cá nhân |
+| **≤ 11:45 13/12** | **Chốt** | `kiem_tra.py --phase 2 --so-nguoi 5` = 0 lỗi, `git status --short` sạch, push cuối | Kiểm link LMS đã nộp | | | |
 
-Ai trễ mốc thì báo lead ngay để dồn việc; ai kẹt CVAT/quyền push thì dán nguyên thông báo lỗi lên nhóm.
+Ai kẹt CVAT / quyền push / xuất file thì dán nguyên thông báo lỗi lên nhóm **ngay**, không ngồi chờ.
 
 **Mẹo chạy song song Phase 2:** cấp `gid` là chuỗi nối tiếp 1 → 5. Đừng ngồi chờ: ai cũng **gộp Track (`M`) cả khúc trước**, chỉ điền `gid` khi người trước báo `gid` ở frame gối. Vật mới hoàn toàn trong khúc mình thì xin số tiếp theo từ Thịnh (sổ ID là nguồn duy nhất cấp số, tránh hai người cấp trùng).
 
