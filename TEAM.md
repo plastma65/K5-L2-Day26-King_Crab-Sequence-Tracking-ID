@@ -24,11 +24,7 @@ Kiểm chéo vòng tròn: 1 → 2, 2 → 3, 3 → 4, 4 → 5, 5 → 1 (người 
 
 ## Cá nhân
 
-Mỗi thành viên đồng thời tạo một báo cáo riêng trong `report/team/` theo dạng:
-
-```text
-report/team/<MSSV>_<HoTen>.md
-```
+Mỗi thành viên đồng thời tạo một báo cáo riêng trong `report/team/`, đặt tên theo MSSV và họ tên viết liền không dấu.
 
 Tên tệp của nhóm: `2A202603230_TranTuanAnh.md`, `2A202603227_DoanTungLam.md`, `2A202603344_NguyenDucHanh.md`, `2A202604046_HoangManhHung.md`, `2A202603354_NguyenTienThinh.md`.
 
@@ -49,12 +45,13 @@ Tên tệp của nhóm: `2A202603230_TranTuanAnh.md`, `2A202603227_DoanTungLam.m
 - **STT & khúc phụ trách:** 3 · frame 7–11
 - **Vai trò & phần việc cụ thể:** Kiểm hướng và kích thước: rà lệch kích thước/hướng ở frame gối và trong `khac_biet_p1.csv`, `khac_biet_p2.csv`.
 - **Bằng chứng:** `nop_bai/p1/goc/3.json`, `nop_bai/p2/goc/3.json`.
+- **Ghi chú phân công lại:** Khúc 7–11 (cả Phase 1 và Phase 2) do Hoàng Mạnh Hùng (STT 4) gán theo phân công lại của trưởng nhóm, xem commit `7d611a7` và `4aa277a`.
 
 ### HoangManhHung-2A202604046
 
 - **STT & khúc phụ trách:** 4 · frame 11–16
 - **Vai trò & phần việc cụ thể:** QC: tổng hợp biên bản kiểm chéo `KIEM_CHEO.md` (frame, vật, vấn đề, trạng thái sửa).
-- **Bằng chứng:** `nop_bai/p1/goc/4.json`, `nop_bai/p2/goc/4.json`, các dòng trong `KIEM_CHEO.md`.
+- **Bằng chứng:** `nop_bai/p1/goc/4.json`, `nop_bai/p2/goc/4.json`, các dòng trong `KIEM_CHEO.md`. Gán thêm khúc 7–11 thay STT 3 (`nop_bai/p1/goc/3.json`, `nop_bai/p2/goc/3.json`).
 
 ### NguyenTienThinh-2A202603354
 
