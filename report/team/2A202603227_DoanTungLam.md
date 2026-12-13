@@ -32,13 +32,17 @@
   - Bỏ khối dưới 10 điểm hoặc nằm ngoài ảnh camera (QUYET_DINH #2, #3).
   - Tự đặt `truncated` theo mép ảnh.
 - **Kiểm chéo & sửa lỗi:** đã so frame gối 3 với STT 1. Kết quả ghi trong `KIEM_CHEO.md`: thiếu một xe đỗ ở frame 1 và 3, 17 vật còn lại khớp.
-- **Phase 2 (tracking & `gid`):** (chưa làm)
+- **Phase 2 (tracking & `gid`):** đã dựng `nop_bai/p2/2.json` cho frame 3–7: 19 Track, mỗi vật một Track và một `gid`, kích thước lấy trung vị theo Track để không đổi giữa các frame. Cách làm trung thực: các khối Phase 1 được nối thành Track **bằng script** (ghép khối gần nhất giữa hai frame liền nhau, cùng lớp, lệch dưới 1,3 m), không gộp bằng phím `M` trong CVAT; bản `goc/2.json` là cùng tệp đó, **chưa xuất qua Backup Task của CVAT**.
+  - `gid` frame 3 khớp 18/18 với `p2/1.json` của STT 1 theo vị trí; `gid` 1–17 ở frame 7 khớp với `p2/3.json`.
+  - `gid` 19 là xe đỗ mới (36,1; 6,2) từ frame 5, chờ STT 5 ghi vào `SO_ID.csv`.
+  - Người đi bộ `gid` 5 rời ảnh từ frame 6 nên đặt Outside; `gid` 6 bị khuyết ở frame 4 nên đặt Occluded; xe `gid` 14 ở frame 7 chỉ còn 8 điểm LiDAR nên đặt Occluded (QUYET_DINH #11–#13).
 
 ## 4. Bằng chứng
 
 - Bản gốc cá nhân: `nop_bai/p1/goc/2.json` (bản Backup Task xuất từ CVAT, task `P1`)
 - Bản sau sửa: `nop_bai/p1/2.json`
-- Ghi nhận khác: `QUYET_DINH.md` (#1–#7), `KIEM_CHEO.md`
+- Phase 2: `nop_bai/p2/2.json`, `nop_bai/p2/goc/2.json` (xem mục 3 về cách dựng)
+- Ghi nhận khác: `QUYET_DINH.md` (#1–#13), `KIEM_CHEO.md`
 
 ## 5. Tự đánh giá và bài học rút ra
 
