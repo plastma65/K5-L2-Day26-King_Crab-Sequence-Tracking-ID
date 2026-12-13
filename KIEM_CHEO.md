@@ -16,4 +16,7 @@
 | 2 | Hạnh → Hùng | 11–16 | Pedestrian gid 2, 3 | `soi_khuc.py --phase 2`: khối người dài 0,95 m (tham khảo 0,6 m) suốt Track | Chờ Hùng sửa ở Phase 2 (không sửa `nop_bai/p1/` nữa) |
 | 2 | Hạnh → Lâm | 7 | 4 người và 2 Car đỗ | `soi_khuc.py --ke` (`2.json` ↔ `3.json`): `2.json` chỉ có người gid 6 (21,5; −9,2), gid 7 (22,7; 8,0), gid 8 (22,7; 8,6), Car gid 18 (40,1; 6,0), Car gid 19 (36,1; 6,2); `3.json` chỉ có người gid 5 (13,6; −8,3) | Chờ Lâm thống nhất (QĐ #12) |
 | 2 | Hạnh → Lâm | 7 | Cyclist gid 16, 9 Pedestrian (gid 1–4, 9–11) | Frame gối 7: kích thước lệch > 15% giữa `p2/2.json` và `p2/3.json` | Chờ Lâm so lại ở frame 7 |
-
+| 2 | Thịnh → Tuấn Anh | 0 | gid 17, Van | Thiếu khối ở frame 0: track bắt đầu từ frame 1, nhưng lidar frame 0 có 55–77 điểm tại khoảng (41,4; 3,5) | Chờ Tuấn Anh sửa |
+| 2 | Thịnh → Tuấn Anh | 0 | gid 18, Car | Thiếu khối ở frame 0: xe đỗ tại (40,1; 5,95), lidar frame 0 có 12 điểm, bằng frame 1 đã gán (13 điểm) | Chờ Tuấn Anh sửa |
+| 2 | Thịnh → Tuấn Anh | 0–3 | gid 15, Truck; gid 16, Cyclist | Trong 0–3 kích thước không đổi (Truck dài 11,00; Cyclist dài 1,90), nhưng khác khúc sau: đổi ở f7→f8 (11,76; 2,21). Cần thống nhất một kích thước cho cả track | Chờ lead chốt kích thước |
+| 2 | Thịnh → Tuấn Anh | 0–3 | gid 12, 13, 14, Car; gid 1, 3, 5, Pedestrian | Trong 0–3 kích thước không đổi; lệch khoảng 0,1 m (Car) hoặc lệch chiều cao/rộng (Pedestrian) so với khúc sau ở f7→f8 | Chờ lead chốt kích thước |
