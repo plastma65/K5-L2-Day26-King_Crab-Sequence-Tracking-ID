@@ -14,3 +14,6 @@
 | 1 | Hạnh → Thịnh | 16 | 7 vật ở frame gối 16 | `soi_khuc.py --ke`: `5.json` chỉ có người (23,6; −8,6); `4.json` chỉ có 5 người x ≈ 16–17, Cyclist (13,0; 4,1), Car (15,4; 6,5) → 7 vật chưa khớp | Chờ Thịnh đồng bộ frame 16 (cùng dòng ở trên) |
 | 1 | Hạnh → Thịnh | 16 | 2 Pedestrian (30,6; −4,x), Car (31,x), Truck (40,1) | Frame gối 16: kích thước lệch > 15% giữa `4.json` và `5.json` | Chờ Thịnh so lại ở frame 16 |
 | 2 | Hạnh → Hùng | 11–16 | Pedestrian gid 2, 3 | `soi_khuc.py --phase 2`: khối người dài 0,95 m (tham khảo 0,6 m) suốt Track | Chờ Hùng sửa ở Phase 2 (không sửa `nop_bai/p1/` nữa) |
+| 2 | Hạnh → Lâm | 7 | 4 người và 2 Car đỗ | `soi_khuc.py --ke` (`2.json` ↔ `3.json`): `2.json` chỉ có người gid 6 (21,5; −9,2), gid 7 (22,7; 8,0), gid 8 (22,7; 8,6), Car gid 18 (40,1; 6,0), Car gid 19 (36,1; 6,2); `3.json` chỉ có người gid 5 (13,6; −8,3) | Chờ Lâm thống nhất (QĐ #12) |
+| 2 | Hạnh → Lâm | 7 | Cyclist gid 16, 9 Pedestrian (gid 1–4, 9–11) | Frame gối 7: kích thước lệch > 15% giữa `p2/2.json` và `p2/3.json` | Chờ Lâm so lại ở frame 7 |
+

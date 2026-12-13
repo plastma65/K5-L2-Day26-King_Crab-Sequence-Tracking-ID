@@ -27,7 +27,7 @@
   - Frame gối 11: Van tại (31,4; 3,4) lệch kích thước > 15% giữa `3.json` và `4.json`.
   - Frame gối 7 (với Lâm): 5 vật chỉ một bên gán; Cyclist và 7 Pedestrian lệch kích thước > 15%.
   - Frame gối 16 (với Thịnh): 7 vật chỉ một bên gán; 4 vật lệch kích thước > 15%.
-  - Phase 2 (`p2/3.json`): 0 lỗi; chỉ còn cảnh báo size của Pedestrian gid 2, 3.
+  - Phase 2 (`p2/3.json` ↔ `p2/2.json`, `p2/4.json`): khúc 3 có 14 Track, 0 lỗi, không Track nào đổi kích thước hay trùng `gid`; frame gối 7 lệch với Lâm 4 người + 2 Car đỗ (QĐ #12) và size của Cyclist/9 người; frame gối 11 khớp hoàn toàn với Hùng.
 - **Phase 2 (tracking & `gid`):** rà size trong Track của khúc 3 (`soi_khuc.py --phase 2`): 14 Track, 0 lỗi, không có Track đổi kích thước hay trùng `gid`.
 
 ## 4. Bằng chứng
