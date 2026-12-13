@@ -7,7 +7,8 @@ macOS / Linux:
 
 Kiểm theo GUIDELINE.md:
 - khối nằm ngoài khúc frame của mình, lớp lạ;
-- tâm khối xa quá 40 m (theo mặt phẳng x, y);
+- tâm khối xa quá 40 m tính từ vị trí xe ghi hình ở chính frame đó (QUYET_DINH #1: point cloud
+  dùng hệ toạ độ cố định, xe ghi hình tiến dần, nên không đo từ gốc toạ độ);
 - kích thước khác hẳn kích thước tham khảo (chỉ báo khối vẽ sai rõ ràng, ngưỡng mặc định 40%);
 - Phase 1: đã điền gid (Phase 1 phải để trống);
 - Phase 2: thiếu gid, gid sai dạng, một Track đổi kích thước, gid trùng ở hai khối cùng frame;
@@ -28,6 +29,23 @@ LOP = {"Car": (4, 1.8, 1.5), "Van": (4.8, 1.9, 2), "Truck": (6, 2.3, 2.8),
        "Pedestrian": (0.6, 0.6, 1.75), "Cyclist": (1.8, 0.7, 1.7)}
 GID_RE = re.compile(r"^[1-9][0-9]*$")
 
+# Vị trí xe ghi hình (x, y) theo frame, ước lượng từ lỗ trống quanh cảm biến trên mặt đường của
+# từng point cloud trong cvat/d26_nhom_backup.zip (bước lưới 0,25 m). Khớp QUYET_DINH #1:
+# x ≈ 2,0 ở frame 3 và ≈ 5,2 ở frame 7, xe tiến khoảng 0,8 m/frame.
+XE_GHI_HINH = {
+    0: (-0.25, 0.25), 1: (0.75, 0.5), 2: (1.25, 0.25), 3: (2.0, 0.25), 4: (3.0, 0.25),
+    5: (4.0, 0.25), 6: (4.5, 0.25), 7: (5.25, 0.25), 8: (6.25, 0.25), 9: (7.0, 0.5),
+    10: (7.75, 0.25), 11: (9.0, 0.5), 12: (9.25, 0.5), 13: (10.25, 0.25), 14: (11.5, 0.5),
+    15: (12.5, 0.25), 16: (13.25, 0.75), 17: (13.5, 1.0), 18: (14.5, 1.0), 19: (15.5, 1.25),
+    20: (16.0, 1.5), 21: (16.5, 1.25), 22: (17.5, 1.5), 23: (18.25, 1.25), 24: (20.25, 1.25),
+}
+
+
+def cach_xe(r):
+    """Khoảng cách (m, mặt phẳng x-y) từ tâm khối tới xe ghi hình ở frame của khối."""
+    x, y = XE_GHI_HINH.get(r["frame"], (0.0, 0.0))
+    return math.hypot(r["p"][0] - x, r["p"][1] - y)
+
 
 def lech_size(label, p, nguong):
     ref = LOP[label]
@@ -42,7 +60,7 @@ def lech_size(label, p, nguong):
 
 def mo_ta(r):
     p = r["p"]
-    return f"{r['label']} gid={r['gid'] or '-'} tại ({p[0]:.1f}, {p[1]:.1f}), cách {math.hypot(p[0], p[1]):.1f} m"
+    return f"{r['label']} gid={r['gid'] or '-'} tại ({p[0]:.1f}, {p[1]:.1f}), cách xe {cach_xe(r):.1f} m"
 
 
 def soat(path, stt, so_nguoi, phase, nguong, ke):
@@ -59,8 +77,8 @@ def soat(path, stt, so_nguoi, phase, nguong, ke):
             continue
         if not dau <= f <= cuoi:
             canh_bao.append((f, f"ngoài khúc {dau}–{cuoi} (ghép sẽ bỏ): {mo_ta(r)}"))
-        if math.hypot(p[0], p[1]) > 40:
-            canh_bao.append((f, f"xa hơn 40 m: {mo_ta(r)}"))
+        if cach_xe(r) > 40:
+            canh_bao.append((f, f"xa hơn 40 m tính từ xe ghi hình: {mo_ta(r)}"))
         sz = lech_size(lb, p, nguong)
         if sz:
             canh_bao.append((f, f"kích thước lạ ({', '.join(sz)}): {mo_ta(r)}"))
