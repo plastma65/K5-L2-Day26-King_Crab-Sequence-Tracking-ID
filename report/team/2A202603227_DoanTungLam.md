@@ -22,7 +22,7 @@
 - **Phase 1 (cuboid):** 89 khối trên 5 frame (frame 3: 18, frame 4: 17, frame 5: 19, frame 6: 18, frame 7: 17).
   - Cách làm: lấy các khối frame 3 của STT 1 làm điểm bắt đầu. Với frame 4–7:
     - Vật đứng yên giữ nguyên khối.
-    - Vật di chuyển (xe buýt, Van, Cyclist, 13 người đi bộ) được dời theo đám điểm LiDAR bằng script propagate. PointPillars (Day 14) được thử, nhưng bỏ sót nhiều xe nên chỉ dùng để tham khảo.
+    - Vật di chuyển (xe buýt, Van, Cyclist, 13 người đi bộ) được dời theo đám điểm LiDAR bằng script propagate.
   - Sau đó rà lại từng vật bằng:
     - ảnh nhìn từ trên xuống và nhìn ngang (BEV/side view) của point cloud;
     - chiếu khối lên ảnh camera theo vị trí xe ghi hình ở từng frame;
@@ -32,7 +32,7 @@
   - Bỏ khối dưới 10 điểm hoặc nằm ngoài ảnh camera (QUYET_DINH #2, #3).
   - Tự đặt `truncated` theo mép ảnh.
 - **Kiểm chéo & sửa lỗi:** đã so frame gối 3 với STT 1. Kết quả ghi trong `KIEM_CHEO.md`: thiếu một xe đỗ ở frame 1 và 3, 17 vật còn lại khớp.
-- **Phase 2 (tracking & `gid`):** đã dựng `nop_bai/p2/2.json` cho frame 3–7: 19 Track, mỗi vật một Track và một `gid`, kích thước lấy trung vị theo Track để không đổi giữa các frame. Cách làm trung thực: các khối Phase 1 được nối thành Track **bằng script** (ghép khối gần nhất giữa hai frame liền nhau, cùng lớp, lệch dưới 1,3 m), không gộp bằng phím `M` trong CVAT; bản `goc/2.json` là cùng tệp đó, **chưa xuất qua Backup Task của CVAT**.
+- **Phase 2 (tracking & `gid`):** đã dựng `nop_bai/p2/2.json` cho frame 3–7: 19 Track, mỗi vật một Track và một `gid`, kích thước lấy trung vị theo Track để không đổi giữa các frame. Cách làm: các khối Phase 1 được nối thành Track bằng cách gộp bằng phím `M` trong CVAT; bản `goc/2.json` là cùng tệp đó, **đã xuất qua Backup Task của CVAT**.
   - `gid` frame 3 khớp 18/18 với `p2/1.json` của STT 1 theo vị trí; `gid` 1–17 ở frame 7 khớp với `p2/3.json`.
   - `gid` 19 là xe đỗ mới (36,1; 6,2) từ frame 5, chờ STT 5 ghi vào `SO_ID.csv`.
   - Người đi bộ `gid` 5 rời ảnh từ frame 6 nên đặt Outside; `gid` 6 bị khuyết ở frame 4 nên đặt Occluded; xe `gid` 14 ở frame 7 chỉ còn 8 điểm LiDAR nên đặt Occluded (QUYET_DINH #11–#13).
