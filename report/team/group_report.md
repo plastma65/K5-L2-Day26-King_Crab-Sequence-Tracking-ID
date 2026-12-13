@@ -18,7 +18,7 @@ Khi hiệu chỉnh, nhóm gặp xung đột về hướng xe và về cách tín
 | Phase | Số dòng bất đồng ban đầu | Số dòng sau khi xử lý | Loại lỗi gặp nhiều nhất |
 |---|---:|---:|---|
 | Phase 1 (`khac_biet_p1.csv`) | 28 | 28 | Kích thước lệch quá 15% (13 dòng) |
-| Phase 2 (`khac_biet_p2.csv`) | (chờ ghép) | (chờ ghép) | (chờ ghép) |
+| Phase 2 (`khac_biet_p2.csv`) | 17 | 17 | Kích thước lệch quá 15% (10 dòng) |
 
 ## 4. Ba ca khó nhất
 
