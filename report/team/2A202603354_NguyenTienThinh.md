@@ -11,13 +11,13 @@
 
 ## 2. Phần việc phụ trách
 
-...
+Gán cuboid và Track khúc frame 16–24. Giữ sổ ID (`SO_ID.csv`).
 
 ## 3. Đóng góp cụ thể
 
 - **Hiệu chỉnh (frame 0 và 12):** ...
 - **Phase 1 (cuboid):** ...
-- **Kiểm chéo & sửa lỗi:** ...
+- **Kiểm chéo & sửa lỗi:** Kiểm khúc 0–3 của STT 1: thiếu khối `gid` 17 và 18 ở frame 0; kích thước không đổi trong 0–3 nhưng lệch với khúc sau ở f7→f8. Khúc của em bị báo (frame 16) thiếu vật so với STT 4, xe buýt ngắn và Car thấp. Ở Phase 2 đã thêm vật ở frame 16; kích thước xe buýt và Car từ frame 17 chưa sửa.
 - **Phase 2 (tracking & `gid`):** Em tạo task `P2`, gộp khúc 16–24 thành Track, điền `gid` theo bảng. Em thêm người `gid` 1–5, Car 12, Cyclist 16 ở frame 17–24 vì thấy trong lidar dù ảnh không thấy (ngoài góc camera), nối Van `gid` 17 thêm frame 23–24. Sau đó điền `gid` 18 cho Car (39,7; 6,4), `gid` 20 cho người (23,7; −8,6), thêm khối frame 16 cho `gid` 20.
   - Nhầm: lúc đầu script làm tròn toạ độ khối cũ, đã sửa lại. Thêm khối frame 16 cho `gid` 20 dù ảnh frame 16 không thấy người, chỉ dựa lidar. Khối frame 16 đó không có trong bản nhóm. Hướng và kích thước Car 18 lệch với bài STT 1 mà em chưa sửa.
 
