@@ -7,3 +7,10 @@
 | 1 | Hùng → Tuấn Anh | 0 | Car đỗ xa nhất bên trái | Cách xe ghi hình 40,8 m, ngoài vùng gán | Đã bỏ ở frame 0 (QĐ #9, commit `3eb02c6`) |
 | 1 | Nhóm → Hùng | 16 | Xe buýt, nhóm người, Cyclist | Khúc 11–16 mỗi frame chỉ có 4 khối (3 Car, 1 Van), thiếu xe buýt, 8 Pedestrian, 1 Cyclist so với khúc 2 và khúc 5 | Đã gán thêm, nay 14 khối mỗi frame |
 | 1 | Hùng → Thịnh | 16 | Nhóm người x ≈ 16, Car (15,4; 6,5), Cyclist, xe buýt, Car (31,1; 6,7) | `soi_khuc.py --ke`: 5.json thiếu 4 người, Car và Cyclist mà khúc 4 có; xe buýt dài 7,7 m (khúc 2, 4: 11–11,8 m); Car cao 1,14 m (khúc 2, 4: 1,5 m) | Chờ Thịnh xem lại |
+| 1 | Hạnh → Hùng | 7–11 | Pedestrian gid 2, 3 (x ≈ 14–15,5) | `soi_khuc.py --ke`: khối người dài 0,95 m (tham khảo 0,6 m), lặp mọi frame 7–11 | Chờ Hùng (đang gán khúc này) sửa |
+| 1 | Hạnh → Hùng | 11 | Van tại (31,4; 3,4) | Frame gối 11: kích thước Van lệch > 15% giữa `3.json` và `4.json` | Chờ Hùng so lại ở frame 11 |
+| 1 | Hạnh → Lâm | 7 | 5 vật ở frame gối 7 | `soi_khuc.py --ke`: `2.json` chỉ có Car (36,1; 6,2), 2 người (21,5; −9,2), (22,7; 8,6), (22,7; 8,0), Car (40,1; 6,0); `3.json` chỉ có Car (31,8; 6,4), người (13,6; −8,3) → 5 vật chưa khớp | Chờ Lâm đồng bộ frame 7 |
+| 1 | Hạnh → Lâm | 7 | Cyclist, 7 Pedestrian | Frame gối 7: kích thước lệch > 15% giữa `2.json` và `3.json` | Chờ Lâm so lại ở frame 7 |
+| 1 | Hạnh → Thịnh | 16 | 7 vật ở frame gối 16 | `soi_khuc.py --ke`: `5.json` chỉ có người (23,6; −8,6); `4.json` chỉ có 5 người x ≈ 16–17, Cyclist (13,0; 4,1), Car (15,4; 6,5) → 7 vật chưa khớp | Chờ Thịnh đồng bộ frame 16 (cùng dòng ở trên) |
+| 1 | Hạnh → Thịnh | 16 | 2 Pedestrian (30,6; −4,x), Car (31,x), Truck (40,1) | Frame gối 16: kích thước lệch > 15% giữa `4.json` và `5.json` | Chờ Thịnh so lại ở frame 16 |
+| 2 | Hạnh → Hùng | 11–16 | Pedestrian gid 2, 3 | `soi_khuc.py --phase 2`: khối người dài 0,95 m (tham khảo 0,6 m) suốt Track | Chờ Hùng sửa ở Phase 2 (không sửa `nop_bai/p1/` nữa) |

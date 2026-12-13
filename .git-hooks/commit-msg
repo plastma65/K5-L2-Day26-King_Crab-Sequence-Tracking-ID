@@ -1,0 +1,25 @@
+#!/bin/sh
+#
+# commit-msg hook: strip every Co-authored-by trailer so commits never
+# contain a co-author.
+#
+# Applies to `git commit`, `git commit --amend`, `git merge`, `git revert`,
+# `git cherry-pick`, etc. (anything that creates a commit message).
+#
+# Installed via: git config core.hooksPath .git-hooks
+# (or globally:   git config --global core.hooksPath <dir>)
+
+msg_file="$1"
+
+# No message file -> nothing to do.
+[ -n "$msg_file" ] && [ -f "$msg_file" ] || exit 0
+
+# Remove lines that are Co-authored-by trailers (case-insensitive).
+# Kept as a separate temp file so a failed write never truncates the message.
+tmp_file="${msg_file}.strip-coauthor"
+awk '
+  tolower($0) ~ /^[ \t]*co-authored-by[ \t]*:/ { next }
+  { print }
+' "$msg_file" > "$tmp_file" && mv "$tmp_file" "$msg_file"
+
+exit 0
