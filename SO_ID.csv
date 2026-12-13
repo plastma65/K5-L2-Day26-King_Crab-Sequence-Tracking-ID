@@ -1,18 +1,21 @@
 gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
-1,Pedestrian,cum 5 nguoi ben phai ~13 m (a) ngoai cung ben trai: ao thun trang quan den; frame 3 bi cot che mot phan,0,,1
-2,Pedestrian,cum 5 nguoi ben phai ~13 m (b): ao khoac den quan jean,0,,1
-3,Pedestrian,cum 5 nguoi ben phai ~14 m (c): toc dai ao nau sam,0,,1
-4,Pedestrian,cum 5 nguoi ben phai ~14 m (d): ao xanh xam quan kaki tui deo cheo,0,,1
-5,Pedestrian,cum 5 nguoi ben phai ~14 m (e) ngoai cung ben phai: ao thun nau quan toi; frame 3 bi cat mep phai anh,0,,1
-6,Pedestrian,nguoi di le ben phai ~22 m mac do trang (de nham voi gid 1),0,,1
-7,Pedestrian,cap 2 nguoi sau xe do gan nhat ben trai ~22 m - nguoi ben phai: ao nau toc sang,0,,1
-8,Pedestrian,cap 2 nguoi sau xe do gan nhat ben trai ~22 m - nguoi ben trai: ao den,0,,1
-9,Pedestrian,cum 3 nguoi xa ben phai ~36 m - ben trai: ao xanh dam; di ve phia xe,0,,1
-10,Pedestrian,cum 3 nguoi xa ben phai ~36 m - giua: ao den bi than cay che; di ve phia xe,0,,1
-11,Pedestrian,cum 3 nguoi xa ben phai ~36 m - ben phai: ao xam nhat; di ve phia xe,0,,1
-12,Car,hatchback xanh reu dam do ben trai gan nhat ~17 m thay duoi xe; dung yen,0,,1
-13,Car,xe xanh den do ben trai thu 2 ~25 m dau xe quay ve phia minh; dung yen,0,,1
-14,Car,xe den do ben trai thu 3 ~33 m bi xe thu 2 che mot phan; dung yen,0,,1
-15,Truck,XE BUYT trang vien do quang cao hinh phu nu ngay phia truoc (duoi ~23 m) chay cung chieu - CHO NHOM CHOT LOP,0,,1
-16,Cyclist,nguoi dap xe ao toi hoi lech trai ~30 m di ve phia minh,0,,1
-17,Van,van xanh duong canh xe buyt ~39 m vao vung tu frame 2,2,,1
+1,Pedestrian,cum 5 nguoi ben phai ~13 m (a) ngoai cung ben trai: ao thun trang quan den; frame 3 bi cot che mot phan,0,24,1
+2,Pedestrian,cum 5 nguoi ben phai ~13 m (b): ao khoac den quan jean,0,24,1
+3,Pedestrian,cum 5 nguoi ben phai ~14 m (c): toc dai ao nau sam,0,24,1
+4,Pedestrian,cum 5 nguoi ben phai ~14 m (d): ao xanh xam quan kaki tui deo cheo,0,24,1
+5,Pedestrian,cum 5 nguoi ben phai ~14 m (e) ngoai cung ben phai: ao thun nau quan toi; frame 3 bi cat mep phai anh,0,24,1
+6,Pedestrian,nguoi di le ben phai ~22 m mac do trang (de nham voi gid 1),0,7,1
+7,Pedestrian,cap 2 nguoi sau xe do gan nhat ben trai ~22 m - nguoi ben phai: ao nau toc sang,0,7,1
+8,Pedestrian,cap 2 nguoi sau xe do gan nhat ben trai ~22 m - nguoi ben trai: ao den,0,7,1
+9,Pedestrian,cum 3 nguoi xa ben phai ~36 m - ben trai: ao xanh dam; di ve phia xe,0,24,1
+10,Pedestrian,cum 3 nguoi xa ben phai ~36 m - giua: ao den bi than cay che; di ve phia xe,0,24,1
+11,Pedestrian,cum 3 nguoi xa ben phai ~36 m - ben phai: ao xam nhat; di ve phia xe,0,24,1
+12,Car,hatchback xanh reu dam do ben trai gan nhat ~17 m thay duoi xe; dung yen,0,24,1
+13,Car,xe xanh den do ben trai thu 2 ~25 m dau xe quay ve phia minh; dung yen,0,24,1
+14,Car,xe den do ben trai thu 3 ~33 m bi xe thu 2 che mot phan; dung yen,0,24,1
+15,Truck,XE BUYT trang vien do quang cao hinh phu nu ngay phia truoc (duoi ~23 m) chay cung chieu - CHO NHOM CHOT LOP,0,24,1
+16,Cyclist,nguoi dap xe ao toi hoi lech trai ~30 m di ve phia minh,0,24,1
+17,Van,van xanh duong canh xe buyt ~39 m vao vung tu frame 2,1,24,1
+18,Car,xe do ben trai xa tai (40.1; 6.0) - xem QD 11,1,24,1
+19,Car,xe do ben trai tai (36.1; 6.2) - xem QD 11,5,7,2
+20,Pedestrian,nguoi di bo ben phai tai (23.7; -8.6) o frame 17,17,24,5
